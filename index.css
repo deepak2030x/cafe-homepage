@@ -1,0 +1,44 @@
+body{
+    background-image: url("https://cdn.freecodecamp.org/curriculum/css-cafe/beans.jpg");
+    padding: 20px 0;
+}
+
+#home-page{
+    width: 50%;
+    margin: 0 auto;
+    background-color: burlywood;
+    padding: 10px 10px;
+    text-align: center;
+}
+
+#home-page .meal, #home-page .amount{
+    display: inline-block;
+    width: 49%;
+    margin: 5px 0;
+    text-align: left;
+}
+
+.items p{
+    padding: 0;
+}
+#home-page .amount{
+    text-align: right;
+}
+
+h1,h2{
+    font-family: Impact, serif;
+}
+a:link{
+    color: black;
+}
+a:hover{
+    color: brown;
+}
+address{
+    font-style: normal;
+}
+hr{
+    height: 2px;
+    color: brown;
+    background-color: brown;
+}
